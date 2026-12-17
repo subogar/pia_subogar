@@ -1,6 +1,6 @@
 # Mi primer repositorio en GitHub by SuBoGar
 
-## Apartado 1:Hola Mundo en Python
+## Apartado 1: Hola Mundo en Python
 
 El objetivo de esta tarea es aprender a utilizar GitHub, crear un repositorio y desarrollar un primer programa en Python.
 
